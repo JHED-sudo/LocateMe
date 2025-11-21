@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">LocateMe</string>
+    <string name="search_view_on_google_maps"><![CDATA[Search & View on Google Maps]]></string>
+    <string name="search_location">Search Location</string>
+    <string name="find_friend">Find Friend</string>
+    <string name="enter_name_to_search">Enter name to search</string>
+    <string name="delete_my_location">Delete My Location</string>
+    <string name="enter_your_name">Enter your name</string>
+    <string name="upload_update_location">Upload / Update Location</string>
+    <string name="name_of_friend_location">Name of Friend/Location</string>
+</resources>

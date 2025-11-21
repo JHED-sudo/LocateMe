@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/gradient_bg"
+    tools:context=".Home_Page">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="20dp"
+        >
+
+        <ImageView
+            android:id="@+id/imageView"
+            android:layout_width="124dp"
+            android:layout_height="129dp"
+            app:srcCompat="@drawable/applogoinside" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="LOCATEME"
+            android:textSize="60sp"
+            android:textStyle="bold"
+            android:textColor="@color/light_green"
+            android:shadowColor="@color/black"
+            android:shadowDx="0"
+            android:shadowDy="5"
+            android:shadowRadius="1"
+            />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="- EXLPORE, LOCATE, REMEMBER -"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="@color/light_green"
+            android:shadowColor="@color/black"
+            android:shadowDx="0"
+            android:shadowDy="5"
+            android:shadowRadius="1"
+            />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnstart"
+            android:layout_width="180dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="100dp"
+            android:background="@drawable/buttons"
+            android:shadowColor="@color/black"
+            android:shadowDx="0"
+            android:shadowDy="5"
+            android:shadowRadius="12"
+            android:text="GET STARTED"
+            android:textColor="@color/white"
+            android:textSize="20sp" />
+
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>
